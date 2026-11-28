@@ -53,5 +53,5 @@ IMAGES
 The public site supports direct HTTPS image URLs in image_urls. For a later upload workflow, configure a Supabase Storage bucket and storage policies before adding uploads.
 
 CONTACT
-WhatsApp is configured as 918887036646 (India country code +91).
+WhatsApp is configured as 919621448904 (India country code +91).
 Email is configured as rshahni326@gmail.com.
