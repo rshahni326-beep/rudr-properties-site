@@ -9,7 +9,7 @@
 
   if ($('year')) $('year').textContent = new Date().getFullYear();
 
-  const WA = cfg.WHATSAPP_NUMBER || '918887036646';
+  const WA = cfg.WHATSAPP_NUMBER || '919621448904';
   if (whatsapp) {
     whatsapp.href = `https://wa.me/${WA}?text=${encodeURIComponent(
       'Hello RUDR PROPERTIES, I would like to enquire about a property.'
